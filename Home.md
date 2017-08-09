@@ -4,4 +4,5 @@ Uma linguagem de programação manerona!
 
 Índice
 ------
-* [Influências](influencias_pt)
+* [Influências](Influencias)
+* [Interpretação, LLVM, JIT, compilação](Llvm)
