@@ -7,3 +7,4 @@ Uma linguagem de programação manerona!
 * [Influências](Influencias)
 * [Interpretação, LLVM, JIT, compilação](Llvm)
 * [Sistema de Tipos](Tipos)
+* [Funções](Funcoes)
