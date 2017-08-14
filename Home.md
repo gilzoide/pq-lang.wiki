@@ -8,3 +8,4 @@ Uma linguagem de programação manerona!
 * [Interpretação, LLVM, JIT, compilação](Llvm)
 * [Sistema de Tipos](Tipos)
 * [Funções](Funcoes)
+* [Overloads](Overloads)
